@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curriculum Vitae — Max</title>
+<meta name="description" content="Max — game developer under MaxGames and founder of Voltra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#ffffff; --ink:#1b1e24; --ink-2:#6b7280; --line:#d7dbe2;
+    --accent:#7f96b8; --accent-deep:#5b7195;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Inter",sans-serif;background:#eef0f3;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;padding:36px 16px}
+  .page{max-width:880px;margin:0 auto;background:var(--paper);box-shadow:0 10px 40px rgba(20,24,32,.08)}
+
+  .head{padding:44px 48px 26px}
+  .head h1{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(34px,6vw,52px);letter-spacing:.01em;color:var(--ink)}
+  .head .name{font-family:"Inter",sans-serif;font-weight:400;font-size:18px;color:var(--accent-deep);margin-top:6px;letter-spacing:.02em}
+  .rule{height:4px;background:var(--accent);margin:0 48px}
+
+  .body{display:grid;grid-template-columns:200px 1fr;gap:0}
+  .side{padding:36px 28px 48px 48px;border-right:1px solid var(--line)}
+  .main{padding:36px 48px 48px 40px}
+
+  h2.side-h{font-family:"Inter",sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--ink);margin-bottom:14px;text-transform:uppercase}
+  .side-block{margin-bottom:34px}
+  .side-block:last-child{margin-bottom:0}
+  .clist{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .clist li{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink-2)}
+  .clist .ic{width:30px;height:30px;border-radius:50%;background:var(--accent);flex:none;display:grid;place-items:center;color:#fff}
+  .clist .ic svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+  .edu-item{margin-bottom:14px}
+  .edu-item .yr{font-size:11px;color:var(--accent-deep);font-weight:600;letter-spacing:.03em}
+  .edu-item .nm{font-size:13.5px;font-weight:600;margin-top:2px}
+  .edu-item .dt{font-size:12px;color:var(--ink-2);margin-top:2px;line-height:1.6}
+
+  .skillcat{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--accent-deep);text-transform:uppercase;margin:14px 0 8px}
+  .skillcat:first-child{margin-top:0}
+  .sk{display:flex;flex-direction:column;gap:8px}
+  .sk-item .lbl{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:4px}
+  .bar{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+  .bar span{display:block;height:100%;background:var(--accent);border-radius:2px}
+
+  h2.main-h{font-family:"Inter",sans-serif;font-weight:700;font-size:14px;letter-spacing:.1em;color:var(--ink);text-transform:uppercase;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:18px}
+  .profile p{font-size:14.5px;color:#3a3f47;max-width:52em}
+  .profile p+p{margin-top:10px}
+
+  .exp{margin-top:34px}
+  .job-title{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--accent-deep);text-transform:uppercase;margin-bottom:18px;margin-top:26px}
+  .job-title:first-child{margin-top:0}
+  .job{margin-bottom:22px;padding-left:16px;border-left:2px solid var(--line);position:relative}
+  .job:before{content:"";position:absolute;left:-5px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .job .row{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px}
+  .job h3{font-size:15.5px;font-weight:700}
+  .job .tag{font-size:11px;color:#fff;background:var(--accent-deep);padding:2px 9px;border-radius:999px;letter-spacing:.03em}
+  .job .yr{font-size:11px;color:var(--ink-2);margin-top:2px}
+  .job p{font-size:13px;color:var(--ink-2);margin-top:6px;max-width:40em}
+
+  footer{text-align:center;padding:26px 0 4px;font-size:11px;color:#9aa1ab}
+
+  @media(max-width:640px){
+    .body{grid-template-columns:1fr}
+    .side{border-right:none;border-bottom:1px solid var(--line)}
+    .head,.side,.main{padding-left:24px;padding-right:24px}
+    .rule{margin:0 24px}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="head">
+    <h1>Curriculum vitae</h1>
+    <div class="name">Max</div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="body">
+    <div class="side">
+
+      <div class="side-block">
+        <h2 class="side-h">Contacts</h2>
+        <ul class="clist">
+          <li><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span> MaxGames.dev</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg></span> 090 5555 7665</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>maxkamaya
+            123@gmail.com</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Hachioji, Tokyo</li>
+        </ul>
+      </div>
+
+      <div class="side-block">
+        <h2 class="side-h">Education</h2>
+        <div class="edu-item">
+          <div class="yr">Current</div>
+          <div class="nm">SISM</div>
+          <div class="dt">Y9</div>
+        </div>
+        <div class="edu-item">
+          <div class="yr">Self-taught</div>
+          <div class="nm">Web development</div>
+          <div class="dt">HTML / CSS / JavaScript, learned independently while building games</div>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <h2 class="side-h">Skills</h2>
+        <div class="skillcat">Professional</div>
+        <div class="sk">
+          <div class="sk-item"><div class="lbl"><span>HTML / CSS / JS</span></div><div class="bar"><span style="width:92%"></span></div></div>
+          <div class="sk-item"><div class="lbl"><span>Firebase</span></div><div class="bar"><span style="width:80%"></span></div></div>
+          <div class="sk-item"><div class="lbl"><span>Three.js / Matter.js</span></div><div class="bar"><span style="width:70%"></span></div></div>
+          <div class="sk-item"><div class="lbl"><span>Product design</span></div><div class="bar"><span style="width:75%"></span></div></div>
+          <div class="sk-item"><div class="lbl"><span>Brand &amp; naming</span></div><div class="bar"><span style="width:78%"></span></div></div>
+        </div>
+        <div class="skillcat">Certification</div>
+        <div class="sk">
+          <div class="sk-item"><div class="lbl"><span>MOS Word</span></div><div class="bar"><span style="width:100%"></span></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="main">
+
+      <div class="profile">
+        <h2 class="main-h">Profile</h2>
+        <p>I'm Max — a 13-year-old game developer and founder. I build browser games under the name MaxGames, and I lead Voltra, a company I started to design and ship products that don't exist yet.</p>
+        <p>Games are where I learned to build. Voltra is where I'm learning to build a business — from naming and branding to sourcing and pitching.</p>
+      </div>
+
+      <div class="exp">
+        <h2 class="main-h">Experience</h2>
+
+        <div class="job-title">Founder</div>
+        <div class="job">
+          <div class="row"><h3>Voltra</h3><span class="tag">2026 —</span></div>
+          <div class="yr">Founder &amp; Representative</div>
+          <p>Founded a company built on one idea: energy, pushed past the limit. Leading brand strategy, product design, and go-to-market for Voltra's first product, 風呂キャンキャンセル — a waterless dry shampoo.</p>
+        </div>
+
+        <div class="job-title">Internship</div>
+        <div class="job">
+          <div class="row"><h3>株式会社先駆</h3><span class="tag">Intern</span></div>
+          <p>Interned at a web development company, building and supporting client websites and gaining hands-on experience in web accessibility.</p>
+        </div>
+
+        <div class="job-title">Competitions &amp; Activities</div>
+        <div class="job">
+          <div class="row"><h3>Kancil Science Competition</h3></div>
+          <p>Participated in the international Kancil science competition.</p>
+        </div>
+        <div class="job">
+          <div class="row"><h3>Swimming competitions</h3></div>
+          <p>Competed in multiple swimming competitions.</p>
+        </div>
+
+        <div class="job-title">Game Developer</div>
+        <div class="job">
+          <div class="row"><h3>Max Suika</h3><span class="tag">Shipped</span></div>
+          <p>Physics-based fruit-merge game built with Matter.js.</p>
+        </div>
+        <div class="job">
+          <div class="row"><h3>Max Tetris</h3><span class="tag">Shipped</span></div>
+          <p>Neon-styled Tetris with 5 modes and online rankings via Firebase.</p>
+        </div>
+        <div class="job">
+          <div class="row"><h3>Max-Up</h3><span class="tag">Shipped</span></div>
+          <p>3D climbing game built in Three.js with drag-based mouse look controls.</p>
+        </div>
+        <div class="job">
+          <div class="row"><h3>Max Dash</h3><span class="tag">Shipped</span></div>
+          <p>Geometry Dash–style platformer with 16 stages and custom color themes.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<footer>Personal details such as school name and exact address are intentionally omitted.</footer>
+</body>
+</html>
